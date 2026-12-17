@@ -23,7 +23,7 @@ comments: false
 
 ### About
 
-I am a PhD Student in Health Economics and Policy at the Johns Hopkins Bloomberg School of Public Health. My research uses applied microeconomics to study how incentives, institutions, and regulation shape economic and social outcomes. My current work focuses on health care providers and pharmaceutical markets.
+I am a PhD Candidate in Health Economics and Policy at the Johns Hopkins Bloomberg School of Public Health. My research uses applied microeconomics to study how incentives, institutions, and regulation shape economic and social outcomes. My current work focuses on health care providers and pharmaceutical markets.
 
 Prior to graduate school, I worked as an Analyst at AmeriHealth Caritas, supporting data-driven decisions for managed care plans.
 
